@@ -18,6 +18,14 @@ Instead of spending hours manually uploading, writing titles, tags, and scheduli
 
 ---
 
+## 🤖 AI Agent Skill
+
+Use ClipPilot's YouTube SEO, cadence planning, and upload automation directly inside your AI agent:
+
+- **Agensi Skill**: [clippilot-youtube-seo](https://www.agensi.io/skills/clippilot-youtube-seo)
+
+---
+
 ## 🌟 Key Features
 
 ### 1. ⏱️ Smart "Drip-Feed" Bulk Cadence Scheduler
